@@ -1,0 +1,36 @@
+package jfx.support.common;
+
+import javafx.application.HostServices;
+import javafx.scene.Scene;
+import javafx.stage.Stage;
+import lombok.Getter;
+import lombok.Setter;
+import java.awt.SystemTray;
+
+/**
+ * The enum {@link GUIState} stores Scene and Stage objects as singletons in this VM.
+ */
+public enum GUIState {
+
+  INSTANCE;
+
+  @Getter
+  @Setter
+  private static Scene scene;
+
+  @Getter
+  @Setter
+  private static Stage stage;
+
+  @Getter
+  @Setter
+  private static String title;
+
+  @Getter
+  @Setter
+  private static HostServices hostServices;
+
+  @Getter
+  @Setter
+  private static SystemTray systemTray;
+}
